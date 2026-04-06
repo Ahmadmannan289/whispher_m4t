@@ -1,0 +1,5 @@
+Model,Language,WER before (%),WER after (%),Delta (pp),Affected utts
+whisper-small,urdu,110.5,89.08,21.42,48
+whisper-small,punjabi,137.08,103.87,33.21,89
+seamless-m4t-medium,urdu,20.03,20.06,-0.02,9
+seamless-m4t-medium,punjabi,107.83,107.26,0.58,42

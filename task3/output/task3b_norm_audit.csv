@@ -1,0 +1,5 @@
+Model,Language,WER original (%),WER normalised (%),WER delta (pp),Affected chars
+whisper-small,urdu,110.5,110.48,0.02,2
+whisper-small,punjabi,137.08,137.08,0.0,0
+seamless-m4t-medium,urdu,20.03,20.01,0.02,1
+seamless-m4t-medium,punjabi,107.83,107.83,0.0,3

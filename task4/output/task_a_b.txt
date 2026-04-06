@@ -1,0 +1,75 @@
+============================================================
+TASK 4a: Script Transliteration for Wrong-Script Punjabi
+============================================================
+  Wrong-script Punjabi utterances: 1148 / 1148
+  WER before transliteration : 122.46%
+  WER after  transliteration : 118.17%
+  Improvement                : +4.29 pp
+  Script confusion accounted for: 3.5% of that subset's WER
+
+  Sample transliterations:
+    audio_id  : 1740
+    reference : ਪਿਰਾਮਿਡ ਦਾ ਸਾਊਂਡ ਅਤੇ ਲਾਈਟ ਸ਼ੋਅ ਇਸ ਖੇਤਰ ਅੰਦਰ ਬੱਚਿਆਂ ਲਈ ਕਰਨ ਵਾਲੀਆਂ ਸਭ ਤੋਂ ਮਜ਼ੇਦਾਰ ਚੀਜ਼ਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।
+    original  : Piraamidha soundate light shoy skhetar andar bachya lay karnawal nye sapt majidar cheeja mitcho ekke.
+    translit  : Piraamidha soundate light shoy skhetar andar bachya lay karnawal nye sapt majidar cheeja mitcho ekke.
+
+    audio_id  : 1687
+    reference : ਅਲਹਿਦਾ ਕਰਨਾ ਅਤੇ ਮੁੜ-ਸੁਮੇਲ ਕਰਨਾ ਹਰੇਕ ਪੀੜ੍ਹੀ ਦੇ ਦੋ ਪੂਲਾਂ ਵਿਚਕਾਰ ਪਰਿਵਰਤਿਤ ਰੂਪ ਨੂੰ ਅੱਗੇ-ਪਿੱਛੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੇਤਰਤੀਬ ਕਰ ਦਿੰਦਾ ਹੈ।
+    original  : alheeda karna afte moor smell karna har ek piri de do pulla vich kar privartit robnu ake pichhe puritra bhietart teb kar dinda hai
+    translit  : alheeda karna afte moor smell karna har ek piri de do pulla vich kar privartit robnu ake pichhe puritra bhietart teb kar dinda hai
+
+    audio_id  : 1802
+    reference : ਇੰਟਰਨੈੱਟ ਬਹੁ-ਗਿਣਤੀ ਅਤੇ ਅੰਤਰਵਿਅਕਤੀ ਸੰਚਾਰ ਦੋਵਾਂ ਤੱਤਾਂ ਦਾ ਸੁਮੇਲ ਕਰਦਾ ਹੈ।
+    original  : अद्रनेट बहुगिन्ती अथे अंतर व्यक्ती संचार दोमबत तदस मेल कर दा हैं
+    translit  : ਅਦ੍ਰਨੇਟ ਬਹੁਗਿਨ੍ਤੀ ਅਥੇ ਅਂਤਰ ਵ੍ਯਕ੍ਤੀ ਸਂਚਾਰ ਦੋਮਬਤ ਤਦਸ ਮੇਲ ਕਰ ਦਾ ਹੈਂ
+
+    audio_id  : 1946
+    reference : ਰੱਦਕਰਨ ਸੰਬੰਧੀ ਨੀਤੀਆਂ ਵੱਖ-ਵੱਖ ਹੁੰਦੀਆਂ ਹਨ ਪਰ ਮਾਰਚ ਦੇ ਅੰਤ ਤੱਕ ਜਿਆਦਾਤਰ ਕੋਰੋਨਾ-ਵਾਇਰਸ ਸੰਬੰਧੀ ਰੱਦਕਰਨ ਨੀਤੀਆਂ ਦਾ ਵਿਸਥਾਰ 2020 ਤੱਕ ਨਹੀਂ ਹੋਇਆ ਜਦੋਂ ਉਲੰਪਿਕ ਦੀ ਸਮਾਂ-ਸੂਚੀ ਤਿਆਰ ਕੀਤੀ ਗਈ ਸੀ।
+    original  : Radhikaran samandhi nitya vak vak hundiya han par march di anthak jayatar corona virus samandhi radhikaran nitya davis thar 2020 tak nahi huya jodho olympic di samas ujityaar kitdi gai si.
+    translit  : Radhikaran samandhi nitya vak vak hundiya han par march di anthak jayatar corona virus samandhi radhikaran nitya davis thar 2020 tak nahi huya jodho olympic di samas ujityaar kitdi gai si.
+
+    audio_id  : 1737
+    reference : ਬਿੱਲੀਆਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸਮਾਜਿਕ ਸ਼ੇਰ ਹਨ ਜਿਹੜੇ ਵੱਡੇ ਸਮੂਹਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਾਈਡ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।
+    original  : बिल्या मिसब तो वस समाजी शेहं ज़े वड़े समोह विचरेंगे हैं जिनारो प्राएद के आजांदार
+    translit  : ਬਿਲ੍ਯਾ ਮਿਸਬ ਤੋ ਵਸ ਸਮਾਜੀ ਸ਼ੇਹਂ ਜ਼ੇ ਵਡ਼ੇ ਸਮੋਹ ਵਿਚਰੇਂਗੇ ਹੈਂ ਜਿਨਾਰੋ ਪ੍ਰਾਏਦ ਕੇ ਆਜਾਂਦਾਰ
+
+
+============================================================
+TASK 4b: Normalisation Pipeline — Waterfall Table
+============================================================
+
+  whisper-small | urdu
+    raw                 : WER = 110.50%
+    unicode_norm        : WER = 110.48%
+    strip_diacritics    : WER = 110.47%
+    strip_punct         : WER = 110.32%
+    numeral_norm        : WER = 110.32%
+    whitespace          : WER = 110.32%
+    Chart saved: charts/task4b_pipeline_whisper-small_urdu.png
+
+  whisper-small | punjabi
+    raw                 : WER = 137.08%
+    unicode_norm        : WER = 137.08%
+    strip_diacritics    : WER = 137.08%
+    strip_punct         : WER = 137.08%
+    numeral_norm        : WER = 137.08%
+    whitespace          : WER = 137.08%
+    Chart saved: charts/task4b_pipeline_whisper-small_punjabi.png
+
+  seamless-m4t-medium | urdu
+    raw                 : WER = 20.03%
+    unicode_norm        : WER = 20.01%
+    strip_diacritics    : WER = 19.55%
+    strip_punct         : WER = 18.58%
+    numeral_norm        : WER = 18.58%
+    whitespace          : WER = 18.58%
+    Chart saved: charts/task4b_pipeline_seamless-m4t-medium_urdu.png
+
+  seamless-m4t-medium | punjabi
+    raw                 : WER = 107.83%
+    unicode_norm        : WER = 107.83%
+    strip_diacritics    : WER = 107.83%
+    strip_punct         : WER = 107.78%
+    numeral_norm        : WER = 107.78%
+    whitespace          : WER = 107.78%
+    Chart saved: charts/task4b_pipeline_seamless-m4t-medium_punjabi.png

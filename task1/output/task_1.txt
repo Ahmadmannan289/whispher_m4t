@@ -1,0 +1,62 @@
+============================================================
+TASK 1a: WER & CER — all 4 configurations
+============================================================
+              Model Language  # Utts  WER (%)  CER (%)
+      whisper-small     urdu     299   110.50    93.50
+      whisper-small  punjabi     574   137.08   120.51
+seamless-m4t-medium     urdu     299    20.03     8.21
+seamless-m4t-medium  punjabi     574   107.83    87.26
+
+============================================================
+TASK 1b: Language-ID accuracy & WER split by correct/wrong LID
+============================================================
+              Model Language  LID Acc (%)  WER correct (%)  WER incorrect (%)  # correct LID  # wrong LID
+      whisper-small     urdu        19.40            51.75             127.08             58          241
+      whisper-small  punjabi        60.98           134.09             142.76            350          224
+seamless-m4t-medium     urdu       100.00            20.03                NaN            299            0
+seamless-m4t-medium  punjabi         0.00              NaN             107.83              0          574
+
+— Detected language value counts —
+
+  whisper-small | urdu:
+detected_lang
+hi    240
+ur     58
+pa      1
+
+  whisper-small | punjabi:
+detected_lang
+pa    350
+hi    142
+ur     27
+mr     16
+si     10
+en      8
+kn      7
+gu      4
+bn      3
+te      2
+
+  seamless-m4t-medium | urdu:
+detected_lang
+urd    299
+
+  seamless-m4t-medium | punjabi:
+detected_lang
+urd    574
+
+============================================================
+TASK 1c: Architecture comparison — Whisper vs SeamlessM4T
+============================================================
+
+  Language: URDU
+    whisper-small                   WER=110.50%  CER=93.50%
+    seamless-m4t-medium             WER=20.03%  CER=8.21%
+
+  Language: PUNJABI
+    whisper-small                   WER=137.08%  CER=120.51%
+    seamless-m4t-medium             WER=107.83%  CER=87.26%
+
+— Winner per language —
+  urdu: seamless-m4t-medium wins by 90.47 WER points
+  punjabi: seamless-m4t-medium wins by 29.25 WER points
